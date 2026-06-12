@@ -21,11 +21,11 @@ importers:
         specifier: ^1.60.0
         version: 1.60.0
       axe-core:
-        specifier: ^4.11.4
-        version: 4.11.4
+        specifier: ^4.12.1
+        version: 4.12.1
       axe-html-reporter:
         specifier: ^2.2.11
-        version: 2.2.11(axe-core@4.11.4)
+        version: 2.2.11(axe-core@4.12.1)
     devDependencies:
       '@types/node':
         specifier: ^25.8.0
@@ -269,6 +269,10 @@ packages:
 
   axe-core@4.11.4:
     resolution: {integrity: sha512-KunSNx+TVpkAw/6ULfhnx+HWRecjqZGTOyquAoWHYLRSdK1tB5Ihce1ZW+UY3fj33bYAFWPu7W/GRSmmrCGuxA==}
+    engines: {node: '>=4'}
+
+  axe-core@4.12.1:
+    resolution: {integrity: sha512-s7iGf5GaVMxEG0ENN9x+xTr7GFZCb1ZP/1uATUpCEK2X78nDB3RwbtFCo9pGAf9ru+VwoQ464DkaLEeRM08wJA==}
     engines: {node: '>=4'}
 
   axe-html-reporter@2.2.11:
@@ -1049,9 +1053,11 @@ snapshots:
 
   axe-core@4.11.4: {}
 
-  axe-html-reporter@2.2.11(axe-core@4.11.4):
+  axe-core@4.12.1: {}
+
+  axe-html-reporter@2.2.11(axe-core@4.12.1):
     dependencies:
-      axe-core: 4.11.4
+      axe-core: 4.12.1
       mustache: 4.2.0
 
   b4a@1.8.1: {}
